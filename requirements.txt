@@ -1,0 +1,13 @@
+ pandas
+ matplotlib
+DecisionTreeClassifier
+GaussianNB
+accuracy_score, precision_score, recall_score, f1_score, ConfusionMatrixDisplay
+ tensorflow
+keras
+LabelEncoder, StandardScaler
+train_test_split
+SimpleImputer
+LinearRegression
+os
+glob
